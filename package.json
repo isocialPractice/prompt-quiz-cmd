@@ -1,0 +1,60 @@
+{
+	"name": "prompt-quiz-cmd",
+	"version": "0.0.1",
+	"description": "Interactive command-line quiz application for learning and practice",
+	"main": "./out/cli.js",
+	"bin": {
+		"prompt-quiz": "./out/cli.js"
+	},
+	"scripts": {
+		"build": "tsc -p ./",
+		"compile": "npm run build",
+		"start": "node out/cli.js",
+		"watch": "tsc -watch -p ./",
+		"lint": "eslint",
+		"test": "node out/cli.js quiz --help",
+		"prepublishOnly": "npm run build"
+	},
+	"keywords": [
+		"quiz",
+		"cli",
+		"learning",
+		"education",
+		"practice",
+		"study",
+		"terminal",
+		"command-line",
+		"interactive"
+	],
+	"author": "isocialPractice",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/isocialPractice/prompt-quiz-cmd"
+	},
+	"bugs": {
+		"url": "https://github.com/isocialPractice/prompt-quiz-cmd/issues"
+	},
+	"homepage": "https://github.com/isocialPractice/prompt-quiz-cmd#readme",
+	"engines": {
+		"node": ">=14.0.0"
+	},
+	"dependencies": {
+		"commander": "^11.1.0"
+	},
+	"devDependencies": {
+		"@eslint/js": "^9.13.0",
+		"@stylistic/eslint-plugin": "^2.9.0",
+		"@types/node": "^22",
+		"eslint": "^9.13.0",
+		"typescript": "^5.8.2",
+		"typescript-eslint": "^8.26.0"
+	},
+	"files": [
+		"out/**/*",
+		"src/**/*",
+		"README.md",
+		"LICENSE"
+	],
+	"preferGlobal": true
+}

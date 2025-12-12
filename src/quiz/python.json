@@ -1,0 +1,125 @@
+{
+  "title": "python",
+  "quiz": [
+    {
+      "id": 1,
+      "question": "What is the output of the following code: `print(type([]))`?",
+      "answer": [
+        "<class 'list'>"
+      ],
+      "hints": [
+        "Think about what Python lists are."
+      ],
+      "category": "python",
+      "multipleChoice": false
+    },
+    {
+      "id": 2,
+      "question": "Which function is used to read data from a file in Python?",
+      "answer": [
+        "open()"
+      ],
+      "hints": [
+        "This function is often used with a mode such as 'r' for reading."
+      ],
+      "category": "python",
+      "multipleChoice": false
+    },
+    {
+      "id": 3,
+      "question": "How do you import the 'math' library in Python?",
+      "answer": [
+        "import math"
+      ],
+      "hints": [
+        "The word 'import' is crucial here."
+      ],
+      "category": "python",
+      "multipleChoice": false
+    },
+    {
+      "id": 4,
+      "question": "What will be the output of `math.sqrt(16)` if the math library has been imported?",
+      "answer": [
+        "4.0"
+      ],
+      "hints": [
+        "What is the square root of 16?"
+      ],
+      "category": "python",
+      "multipleChoice": false
+    },
+    {
+      "id": 5,
+      "question": "Which of the following is not a valid way to create a dictionary in Python? \nA) `my_dict = {}` \nB) `my_dict = dict()` \nC) `my_dict = []`",
+      "answer": [
+        "C) `my_dict = []`"
+      ],
+      "hints": [
+        "Dictionaries are not created with square brackets."
+      ],
+      "category": "python",
+      "multipleChoice": false
+    },
+    {
+      "id": 6,
+      "question": "What is the purpose of the 'requests' library in Python?",
+      "answer": [
+        "To make HTTP requests to web services"
+      ],
+      "hints": [
+        "Think about how you might interact with APIs."
+      ],
+      "category": "python",
+      "multipleChoice": false
+    },
+    {
+      "id": 7,
+      "question": "What will the following code output? `print('Hello, {}'.format('World'))`",
+      "answer": [
+        "Hello, World"
+      ],
+      "hints": [
+        "This is another way to format strings in Python."
+      ],
+      "category": "python",
+      "multipleChoice": false
+    },
+    {
+      "id": 8,
+      "question": "Which of the following commands will install the 'numpy' library? \nA) `pip install numpy` \nB) `install numpy` \nC) `numpy install`",
+      "answer": [
+        "A) `pip install numpy`"
+      ],
+      "hints": [
+        "The command line tool used for installing Python packages is called 'pip'."
+      ],
+      "category": "python",
+      "multipleChoice": false
+    },
+    {
+      "id": 9,
+      "question": "What is the correct syntax for defining a function in Python?",
+      "answer": [
+        "def function_name():"
+      ],
+      "hints": [
+        "Definition starts with the keyword 'def'."
+      ],
+      "category": "python",
+      "multipleChoice": false
+    },
+    {
+      "id": 10,
+      "question": "How would you create a virtual environment in Python?",
+      "answer": [
+        "python -m venv env_name"
+      ],
+      "hints": [
+        "This command uses the 'venv' module."
+      ],
+      "category": "python",
+      "multipleChoice": false
+    }
+  ]
+}
